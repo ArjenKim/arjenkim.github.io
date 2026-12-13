@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="76" viewBox="0 0 76 76" fill="none" role="img" aria-label="progress-ring">
+<circle cx="38" cy="38" r="30" fill="none" stroke="#E9EEFB" stroke-width="7"/>
+<circle cx="38" cy="38" r="30" fill="none" stroke="#3D6BFF" stroke-width="7" stroke-linecap="round"
+        stroke-dasharray="135.72 188.50" transform="rotate(-90 38 38)"/>
+<text x="38" y="43" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#16244A" letter-spacing="0" text-anchor="middle">72%</text></svg>

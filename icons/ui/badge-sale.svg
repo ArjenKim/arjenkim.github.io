@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="32" viewBox="0 0 116 32" fill="none" role="img" aria-label="badge-sale">
+<rect x="0.75" y="0.75" width="114.5" height="30.5" rx="15.25" fill="#FFF1F2" stroke="#FFD0D5" stroke-width="1.5"/>
+<path d="M21.6 8.4H17.2C16.6 8.4 16.1 8.6 15.7 9L10.3 14.4C9.5 15.2 9.5 16.5 10.3 17.3L14.7 21.7C15.5 22.5 16.8 22.5 17.6 21.7L23 16.3C23.4 15.9 23.6 15.4 23.6 14.8V10.4C23.6 9.3 22.7 8.4 21.6 8.4Z" fill="#FFD9DE" stroke="#E0243A" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="19.6" cy="12.4" r="1.6" fill="#E0243A"/>
+<text x="32" y="21" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#D11B31" letter-spacing="0.3">SALE −25%</text></svg>

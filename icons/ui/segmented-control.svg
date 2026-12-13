@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="40" viewBox="0 0 216 40" fill="none" role="img" aria-label="segmented-control">
+<rect width="216" height="40" rx="12" fill="#EFF3FB"/>
+<rect x="4" y="4" width="68" height="32" rx="9" fill="#FFFFFF" stroke="#E1E8F7" stroke-width="1"/>
+<text x="38" y="24.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#16244A" letter-spacing="0" text-anchor="middle">Day</text>
+<text x="110" y="24.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#7A85A0" letter-spacing="0" text-anchor="middle">Week</text>
+<text x="182" y="24.6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#7A85A0" letter-spacing="0" text-anchor="middle">Month</text></svg>
