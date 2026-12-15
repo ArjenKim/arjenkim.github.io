@@ -106,6 +106,9 @@ h2{font-size:clamp(24px,3.2vw,34px);letter-spacing:-.025em;margin:0;font-weight:
 .linkcard p{margin:0;font-size:14.5px;color:var(--muted)}
 .linkcard .go{margin-top:auto;padding-top:4px;font-size:13.5px;font-weight:600;color:var(--ink);display:inline-flex;align-items:center;gap:7px}
 .linkcard .go svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.linkcard.feature{grid-column:1/-1;border-color:#CBD9F7;background:linear-gradient(180deg,#F8FAFF,#fff)}
+.linkcard.feature h3{font-size:clamp(20px,2.6vw,26px)}
+.linkcard .host .tag{margin-left:7px;vertical-align:middle;text-transform:none;letter-spacing:0}
 
 footer{background:#0B1224;color:#8FA0C6;padding:52px 0;margin-top:0}
 footer .wrap{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;align-items:flex-start}
@@ -159,12 +162,12 @@ footer .brandline{color:#fff;font-weight:700;font-size:17px;margin-bottom:6px}
 <div class="hero"><div class="wrap">
   <div class="eyebrow">Deals · Curated 2026</div>
   <h1>고른 것만,<br/>이유와 함께.</h1>
-  <p class="lede">값싼 것과 좋은 것은 다릅니다. 직접 비교해 보고 남길 만한 것만 모았습니다. 지금은 1만 원대부터 3만 원대까지 무선 키보드 3종, 제가 직접 그린 아이콘 시스템 60점, 그리고 요즘 쓰는 AI 비서·에이전트 3종의 초대 링크가 들어 있습니다.</p>
+  <p class="lede">값싼 것과 좋은 것은 다릅니다. 직접 비교해 보고 남길 만한 것만 모았습니다. 지금은 1만 원대부터 3만 원대까지 무선 키보드 3종, 제가 직접 그린 아이콘 시스템 60점, 요즘 쓰는 AI 비서·에이전트 3종의 초대 링크, 그리고 오늘 올린 &lsquo;모두의 AI&rsquo; 3사 가입·사용법 총정리가 들어 있습니다.</p>
   <div class="chips">
     <span class="chip">10,400원~34,900원 기기</span>
     <span class="chip">Aurora 아이콘 60점 · $1</span>
     <span class="chip">AI 비서·에이전트 3종 초대</span>
-    <span class="chip">2026년 12월 14일 기준</span>
+    <span class="chip">2026년 12월 15일 기준</span>
     <span class="chip">Paju, 대한민국</span>
   </div>
   <div class="cta">
@@ -351,12 +354,19 @@ footer .brandline{color:#fff;font-weight:700;font-size:17px;margin-bottom:6px}
   <div class="sec-head">
     <div>
       <h2>블로그 &amp; 포트폴리오</h2>
-      <p>기기 리뷰는 블로그에, 아이콘 작업과 제작 과정은 포트폴리오에 정리해 두었습니다.</p>
+      <p>기기 리뷰와 AI 서비스 사용기는 블로그에, 아이콘 작업과 제작 과정은 포트폴리오에 정리해 두었습니다.</p>
     </div>
     <div class="meta">04 / Links</div>
   </div>
 
   <div class="linkcards">
+    <a class="linkcard feature" href="https://liberalist.pe.kr/모두의-ai-가입-사용법-총정리/" target="_blank" rel="noopener">
+      <span class="host">liberalist.pe.kr · 2026년 12월 15일<span class="tag">새 글</span></span>
+      <h3>모두의 AI 가입 방법·사용법·꿀팁 총정리 (SKT 에이닷올 · KT 이음큐브 · 카카오 톡톡박사)</h3>
+      <p>2026년 12월 15일 정식 출시된 전 국민 무료 AI 3종을 한 표로 비교했습니다. 서비스별 가입·접속 방법과 실전 사용법, 부모님 폰에 맞는 세팅 팁, &lsquo;사전 신청&rsquo; 사칭 문자 주의사항까지 한 번에 정리했습니다.</p>
+      <span class="go">새 글 읽기 <svg viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M9.5 7H17v7.5"/></svg></span>
+    </a>
+
     <a class="linkcard" href="https://liberalist.pe.kr" target="_blank" rel="noopener">
       <span class="host">liberalist.pe.kr</span>
       <h3>Korean Liberalist Blog</h3>
